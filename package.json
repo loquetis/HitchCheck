@@ -1,0 +1,39 @@
+{
+  "name": "hitchcheck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tow & Load Physics Coach — offline-first Android app for trailer tongue weight, payload, axle load, sway risk, and photo squat checks.",
+  "author": "HitchCheck",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cap:sync": "npm run build && cap sync android",
+    "android:apk": "npm run cap:sync && cd android && ./gradlew assembleDebug && mkdir -p ../dist-apk && cp app/build/outputs/apk/debug/app-debug.apk ../dist-apk/HitchCheck-1.0.0-android.apk"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.2",
+    "@capacitor/camera": "^8.2.10",
+    "@capacitor/core": "^8.7.2",
+    "@capacitor/preferences": "^8.0.2",
+    "@capacitor/status-bar": "^8.0.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
