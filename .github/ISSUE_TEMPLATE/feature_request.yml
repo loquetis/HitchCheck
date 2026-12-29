@@ -1,0 +1,72 @@
+name: Feature request
+description: Suggest an idea or improvement for HitchCheck
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. HitchCheck is an offline tow and load coach
+        (profiles, load simulator, photo squat checker, and printable load sheet).
+  - type: input
+    id: version
+    attributes:
+      label: HitchCheck version
+      description: The version you are using, if known.
+      placeholder: "1.0.0"
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: OS / platform
+      options:
+        - Android (installed APK)
+        - Android (browser preview)
+        - Desktop browser
+        - Other
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Rig / load simulator
+        - Profiles
+        - Photo squat checker
+        - Load sheet
+        - Persistence / saved data
+        - Android install / camera
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What driveway or towing problem should this solve?
+      placeholder: I'm trying to ... but HitchCheck currently ...
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What should HitchCheck do instead?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches or workarounds you have tried.
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Mockups, screenshots, or example rigs that would help.
+    validations:
+      required: false
