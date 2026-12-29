@@ -1,0 +1,90 @@
+name: Bug report
+description: Report a problem with HitchCheck
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please fill in as much detail as you can.
+        Do not use this form for security vulnerabilities; see the security policy instead.
+  - type: input
+    id: version
+    attributes:
+      label: HitchCheck version
+      description: The app version from the load sheet, APK, or `package.json` (for example 1.0.0).
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: OS / platform
+      description: Where did you run HitchCheck?
+      options:
+        - Android (installed APK)
+        - Android (browser preview)
+        - Desktop browser
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS / browser version
+      description: Android version and device, or browser name and version.
+      placeholder: "Android 15 on Pixel 8 / Chrome 131"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the app is affected?
+      options:
+        - Rig / load simulator
+        - Profiles
+        - Photo squat checker
+        - Load sheet
+        - Persistence / saved data
+        - Android install / camera
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps someone else can follow.
+      placeholder: |
+        1. Open HitchCheck
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Paste logs or attach screenshots. Remove anything private such as VINs or location details.
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Vehicle/trailer setup, foldable vs phone layout, or anything else that helps.
+    validations:
+      required: false

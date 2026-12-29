@@ -31,3 +31,7 @@ npm run android:apk
 The debug-signed sideload APK is written to `dist-apk/HitchCheck-1.0.0-android.apk`.
 
 `versionCode` is `1` and `versionName` is `1.0.0`.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
