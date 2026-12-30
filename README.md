@@ -35,3 +35,9 @@ The debug-signed sideload APK is written to `dist-apk/HitchCheck-1.0.0-android.a
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+Bundled third-party components keep their own licenses: the Gradle Wrapper (Apache-2.0) in `android/gradle/wrapper/gradle-wrapper.jar` (`META-INF/LICENSE`).
